@@ -275,7 +275,7 @@ export const Hero = () => {
           {[
             { value: "3+", label: "Projects", icon: "📂" },
             { value: "5+", label: "Technologies", icon: "🛠️" },
-            { value: "3+", label: "Years Learning", icon: "📚" },
+            //{ value: "3+", label: "Years Learning", icon: "📚" },
             { value: "100%", label: "Passion", icon: "💜" },
           ].map((stat, index) => (
             <motion.div

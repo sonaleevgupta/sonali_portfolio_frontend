@@ -5,7 +5,7 @@ import { Button } from "./ui/button";
 export const Hero = () => {
   const handleDownloadResume = () => {
     const link = document.createElement("a");
-    link.href = "/resume.pdf";
+    link.href = "/Ressume.pdf";
     link.download = "Sonali_Gupta_Resume.pdf";
     link.click();
   };
@@ -184,7 +184,7 @@ export const Hero = () => {
             >
               {[
                 { href: "https://linkedin.com/in/sonalivgupta", icon: Linkedin, label: "LinkedIn" },
-                { href: "https://github.com/sonaligupta", icon: Github, label: "GitHub" },
+                { href: "https://github.com/sonaleevgupta", icon: Github, label: "GitHub" },
                 { href: "mailto:sonaleevgupta@gmail.com", icon: Mail, label: "Email" },
               ].map((social) => (
                 <motion.a
@@ -228,21 +228,13 @@ export const Hero = () => {
 
               {/* Profile container */}
               <div className="relative w-72 h-72 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary/20 shadow-2xl shadow-primary/20">
-                <div className="w-full h-full bg-gradient-to-br from-primary/10 via-background to-accent/10 flex items-center justify-center">
-                  <div className="text-center">
-                    <motion.div
-                      className="w-28 h-28 mx-auto mb-4 rounded-full gradient-bg flex items-center justify-center shadow-lg"
-                      animate={{ scale: [1, 1.05, 1] }}
-                      transition={{ duration: 3, repeat: Infinity }}
-                    >
-                      <span className="text-4xl font-display font-bold text-primary-foreground">
-                        SG
-                      </span>
-                    </motion.div>
-                    <p className="text-sm text-muted-foreground">Profile Photo</p>
-                  </div>
-                </div>
-              </div>
+  <img
+    src="/prof-pic.jpg"
+    alt="Sonali Gupta"
+    className="w-full h-full object-cover"
+  />
+</div>
+
 
               {/* Floating elements */}
               <motion.div
@@ -283,7 +275,7 @@ export const Hero = () => {
           {[
             { value: "3+", label: "Projects", icon: "📂" },
             { value: "5+", label: "Technologies", icon: "🛠️" },
-            { value: "2+", label: "Years Learning", icon: "📚" },
+            { value: "3+", label: "Years Learning", icon: "📚" },
             { value: "100%", label: "Passion", icon: "💜" },
           ].map((stat, index) => (
             <motion.div

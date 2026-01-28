@@ -188,7 +188,7 @@ export const Projects = () => {
             asChild
           >
             <a
-              href="https://github.com/sonaligupta"
+              href="https://github.com/sonaleevgupta"
               target="_blank"
               rel="noopener noreferrer"
             >

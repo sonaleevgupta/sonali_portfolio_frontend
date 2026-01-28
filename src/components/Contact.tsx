@@ -26,29 +26,44 @@ export const Contact = () => {
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    setIsLoading(true);
+  e.preventDefault();
+  setIsLoading(true);
 
-    // Simulate form submission - replace with actual backend call
-    try {
-      await new Promise((resolve) => setTimeout(resolve, 1500));
+  try {
+    const response = await fetch("https://sonali-s-portfolio-backend.onrender.com//send-email", {
 
-      toast({
-        title: "Message sent successfully! ✨",
-        description: "Thank you for reaching out. I'll get back to you soon.",
-      });
 
-      setFormData({ name: "", email: "", subject: "", message: "" });
-    } catch (error) {
-      toast({
-        title: "Error sending message",
-        description: "Please try again or email me directly.",
-        variant: "destructive",
-      });
-    } finally {
-      setIsLoading(false);
-    }
-  };
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(formData),
+    });
+
+    if (!response.ok) throw new Error("Failed");
+
+    toast({
+      title: "Message sent successfully ✨",
+      description: "Thank you! I will contact you soon.",
+    });
+
+    setFormData({
+      name: "",
+      email: "",
+      subject: "",
+      message: "",
+    });
+  } catch (error) {
+    toast({
+      title: "Failed to send message",
+      description: "Please try again later.",
+      variant: "destructive",
+    });
+  } finally {
+    setIsLoading(false);
+  }
+};
+
 
   const contactInfo = [
     {

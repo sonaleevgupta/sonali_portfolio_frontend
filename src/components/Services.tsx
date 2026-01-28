@@ -1,5 +1,9 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
+import { Monitor } from "lucide-react";
+import { Brain } from "lucide-react";
+
+
 import { useRef } from "react";
 import {
   Globe,
@@ -36,14 +40,7 @@ const services = [
     features: ["API design", "Database integration", "Secure systems"],
     color: "from-emerald-500 to-teal-500",
   },
-  {
-    icon: Layout,
-    title: "Portfolio Websites",
-    description:
-      "Designing and developing professional portfolio websites that showcase your work effectively.",
-    features: ["Personal branding", "Project showcase", "Contact forms"],
-    color: "from-orange-500 to-amber-500",
-  },
+
   {
     icon: Smartphone,
     title: "Responsive Design",
@@ -52,6 +49,34 @@ const services = [
     features: ["Mobile-first", "Cross-device", "Adaptive layouts"],
     color: "from-pink-500 to-rose-500",
   },
+
+{
+  icon: Monitor,
+  title: "Frontend Development",
+  description:
+    "Building responsive, interactive, and user-friendly interfaces using modern frontend technologies.",
+  features: [
+    "Responsive UI design",
+    "Interactive components",
+    "Performance optimization"
+  ],
+  color: "from-blue-500 to-indigo-500",
+},
+{
+  icon: Brain,
+  title: "AI-Integrated Solutions",
+  description:
+    "Building intelligent, AI-powered features that enhance user experience and automate real-world business workflows.",
+  features: [
+    "AI chatbots & virtual assistants",
+    "API-based AI integration",
+    "Smart automation & insights"
+  ],
+  color: "from-purple-500 to-fuchsia-500",
+},
+
+
+
 ];
 
 export const Services = () => {

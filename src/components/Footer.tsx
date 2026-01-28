@@ -15,7 +15,7 @@ export const Footer = () => {
       label: "LinkedIn",
     },
     {
-      href: "https://github.com/sonaligupta",
+      href: "https://github.com/sonaleevgupta",
       icon: Github,
       label: "GitHub",
     },

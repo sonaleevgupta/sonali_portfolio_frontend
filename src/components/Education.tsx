@@ -57,7 +57,7 @@ export const Education = () => {
             My <span className="gradient-text">Academic Journey</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            Building a strong foundation in computer science and software development
+            Building a strong foundation in computer science and software and AI agent development
           </p>
         </motion.div>
 

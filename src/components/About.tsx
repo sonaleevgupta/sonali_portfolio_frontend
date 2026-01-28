@@ -92,7 +92,7 @@ export const About = () => {
                   I'm <span className="font-bold gradient-text">Sonali Gupta</span>, a passionate{" "}
                   <span className="font-semibold">Software Developer</span> and{" "}
                   <span className="font-semibold">B.Sc. Computer Science</span> student at
-                  Mumbai University.
+                University of Mumbai.
                 </p>
               </div>
               <p className="text-muted-foreground leading-relaxed text-lg">

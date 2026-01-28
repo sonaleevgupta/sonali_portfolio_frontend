@@ -29,7 +29,7 @@ export const Navbar = () => {
   const handleDownloadResume = () => {
     // Create a placeholder resume download - in production, this would link to actual PDF
     const link = document.createElement("a");
-    link.href = "/resume.pdf";
+    link.href = "/Ressume.pdf";
     link.download = "Sonali_Gupta_Resume.pdf";
     link.click();
   };
